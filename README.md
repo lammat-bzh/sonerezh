@@ -2,10 +2,10 @@
 
 > **Rejoins la ronde : on danse, on rit, on devient amis.**
 
-Dépôt de la musique de **[Lammat](https://github.com/lammat-bzh)** — association bretonne qui fait danser (gavotte, an-dro…), organise des fest-noz et un Stammtisch chaque mercredi dans un nouveau bar.
+Dépôt de la musique de **[Lammat](https://github.com/lammat-bzh)** : association bretonne qui fait danser (gavotte, an-dro…), organise des fest-noz et un Stammtisch chaque mercredi dans un nouveau bar.
 *« Sonerezh » = « musique » en breton.*
 
-Ici vivent nos **compositions** (projets FL Studio) et leurs **exports** destinés à YouTube, Spotify & Deezer — libres pour vos mariages, anniversaires et soirées entre amis.
+Ici vivent nos **compositions** (projets FL Studio) et leurs **exports** destinés à YouTube, Spotify & Deezer : libres pour vos mariages, anniversaires et soirées entre amis.
 
 ---
 
@@ -49,7 +49,7 @@ sonerezh/
 
 | Élément | Rôle |
 |---|---|
-| `<Nom>.flp` | Le projet FL Studio — **la source** |
+| `<Nom>.flp` | Le projet FL Studio : **la source** |
 | `samples/` | Tes sons perso importés. ⚠️ **À versionner** : le `.flp` ne stocke que des *chemins*, sinon le projet s'ouvre avec des sons manquants sur une autre machine. |
 | `renders/` | Bounces, stems, versions de travail |
 | `release/` | Présent **uniquement pour les beats publiés** |
