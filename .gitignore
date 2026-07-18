@@ -1,0 +1,11 @@
+# Sauvegardes automatiques de FL Studio
+Backup/
+*.autosave
+
+# Vidéos YouTube : regénérées depuis cover + audio (voir tools/make_video.sh)
+*.mp4
+
+# Fichiers systèmes
+.DS_Store
+Thumbs.db
+desktop.ini
