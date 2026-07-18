@@ -127,4 +127,10 @@ git lfs unlock Beats/Mon_Beat/Mon_Beat.flp   # je libère
 
 ---
 
+## 🔗 Ressources — apprendre les danses
+
+Pour composer une musique vraiment *dansable*, mieux vaut connaître les pas : les **[14 tutos de danses bretonnes de Tamm Kreiz](https://www.youtube.com/playlist?list=PLwATTW_EfiwP5Bw3740ZqNSQRyxKBEuAe)** (gavotte, an-dro, hanter-dro, plinn…) sont une mine. *Tamm Kreiz* est l'observatoire de référence de la musique et de la danse bretonnes.
+
+---
+
 *Kenavo, ha deuit da zañsal ! 🔴⚪*
